@@ -1,0 +1,5 @@
+{
+  "name": "Analyseur 5T3F de Contenu Vidéo AI",
+  "description": "Transformez des vidéos en rapports structurés et synthétiques en utilisant l'IA. Fournissez une vidéo, sa transcription et les changements de plan pour générer un résumé, extraire les points clés et obtenir la transcription complète.",
+  "requestFramePermissions": []
+}
